@@ -1,0 +1,2 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-src https://eijifromjumia.github.io https://nuitdinfophantom.ai.studio https://ctrl-alt-tab.netlify.app; object-src 'none'; base-uri 'self'; form-action 'self'
